@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<AllFlags>
+  <program>some_program_name</program>
+  <usage>Usage string</usage>
+  <flag>
+    <file>path/to/file.cpp</file>
+    <name>flag1</name>
+    <meaning>meaning1</meaning>
+    <default>def1</default>
+    <current>curr1</current>
+    <type>string</type>
+  </flag>
+</AllFlags>

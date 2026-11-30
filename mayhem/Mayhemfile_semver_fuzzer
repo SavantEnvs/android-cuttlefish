@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: semver_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/semver_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/semver_fuzzer
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="seed" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="37.4219" lon="-122.0840"><ele>10.5</ele><time>2024-01-01T12:00:00Z</time><name>A</name><desc>first</desc></wpt>
+  <trk><name>t</name><trkseg>
+    <trkpt lat="37.4220" lon="-122.0841"><ele>11</ele><time>2024-01-01T12:00:05Z</time></trkpt>
+    <trkpt lat="37.4221" lon="-122.0842"><ele>12</ele><time>2024-01-01T12:00:10Z</time></trkpt>
+  </trkseg></trk>
+  <rte><rtept lat="1.5" lon="2.5"><time>2024-01-01T12:01:00Z</time></rtept></rte>
+</gpx>

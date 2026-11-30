@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: lz4_legacy_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lz4_legacy_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/lz4_legacy_fuzzer
+    libfuzzer: true
+    timeout: 5

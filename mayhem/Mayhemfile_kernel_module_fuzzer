@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: kernel_module_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kernel_module_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/kernel_module_fuzzer
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,4 @@
+board=vsoc_x86_64
+require version-bootloader=0.1
+# comment
+key = value with = sign

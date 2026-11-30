@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: gflags_xml_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gflags_xml_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/gflags_xml_fuzzer
+    libfuzzer: true
+    timeout: 5

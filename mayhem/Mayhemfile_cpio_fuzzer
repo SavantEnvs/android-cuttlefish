@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: cpio_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cpio_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/cpio_fuzzer
+    libfuzzer: true
+    timeout: 5

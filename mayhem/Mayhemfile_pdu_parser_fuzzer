@@ -1,0 +1,10 @@
+project: savantenvs/android-cuttlefish
+target: pdu_parser_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdu_parser_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/pdu_parser_fuzzer
+    libfuzzer: true
+    timeout: 5
